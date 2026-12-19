@@ -18,7 +18,7 @@ No! I will not make any of this in your pagan languages like Python, Javascript(
 However, I might be down to get a little ziggy or rusty. 
 The lower the language the higher the IQ. The inverse also applies.
 
-P.S. I only believe in camelCase and I'll allow a little PascalCase. Anything else is a grave sin.
+P.S. I only believe in camelCase and I'll allow a little PascalCase. Anything else is a grave sin. I'll also eventually organize the code structure.
 
 ## Copied Projects - Learning and instructed
 1. Daily greetings project from *Tiny C Projects* book: https://github.com/Mwi-mfu/DailyGreetings
