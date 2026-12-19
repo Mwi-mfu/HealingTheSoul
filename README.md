@@ -1,4 +1,4 @@
-# HealingTheSoul
+# HealingTheSoulWithC
 So, I've been thinking a lot and I realized that I don't really go to church or partake in religion. The whole concept always made me feel weird. 
 
 Because of all that, I've decided to make my own church. A place where I can feel God's presence, _The terminal_. It shall be my house of God and my prayers shall be written in C. Nobody but me will understand what I have going on in this little house of God I've constructed. Hidden away in the most unfitting of places. Far from the light of day. Out of the eyes of the pharisees.
@@ -17,6 +17,8 @@ No! I will not make any of this in your pagan languages like Python, Javascript(
 
 However, I might be down to get a little ziggy or rusty. 
 The lower the language the higher the IQ. The inverse also applies.
+
+P.S. I only believe in camelCase and I'll allow a little PascalCase. Anything else is a grave sin.
 
 ## Copied Projects - Learning and instructed
 1. Daily greetings project from *Tiny C Projects* book: https://github.com/Mwi-mfu/DailyGreetings
