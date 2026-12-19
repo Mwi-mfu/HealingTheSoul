@@ -5,4 +5,21 @@ Because of all that, I've decided to make my own church. A place where I can fee
 
 With that being said. I'll update this repository with links to my monuments, sacrifices and prayers to God. This is my temple.
 
-Signed Mwi-mfu
+Signed, Mwi-mfu
+
+
+# PROJECTS
+These are projects that I have built in honor of my capabilities granted to me by the Lord. They include notes, songs and of course, source code. Please compile using clang. You can use something else but that would make you dirty heathen. So please, be a man. Use Clang.
+
+Some of these still need compilation instructions and comments, but I believe that you're smart enough to figure it out if I let you read this. 
+
+No! I will not make any of this in your pagan languages like Python, Javascript(Hated with a passion) and any other interpreted language. I will not make it in your corporate languages. So no C# (Even though I love her), Java, Kotlin, Dart or any corporate languages. Those languages have been tainted with the blood of developers without the gull to rage against the machine. 
+
+However, I might be down to get a little ziggy or rusty. 
+The lower the language the higher the IQ. The inverse also applies.
+
+## Copy
+1. Daily greetings project from *Tiny C Projects* book: https://github.com/Mwi-mfu/DailyGreetings
+  
+## Original
+1. MindBoard: https://github.com/Mwi-mfu/MindBoard
